@@ -1,0 +1,37 @@
+# Android / Gradle build outputs & compiled APKs
+.gradle/
+build/
+app/build/
+dist/
+output/
+release/
+debug/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Local SDK / portable build toolchain downloaded by compilar_apk.bat
+.tools/
+local.properties
+
+# App signing keys, keystores, and saved signing credentials (NEVER commit)
+keystore/
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.crt
+keystore.properties
+signing.properties
+credentials.properties
+
+# IDE / OS metadata
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

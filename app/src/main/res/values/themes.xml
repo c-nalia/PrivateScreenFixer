@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PrivateScreenFixer" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/psf_primary</item>
+        <item name="colorSecondary">@color/psf_accent</item>
+        <item name="android:windowBackground">@color/psf_bg</item>
+        <item name="android:statusBarColor">@color/psf_bg</item>
+        <item name="android:navigationBarColor">@color/psf_bg</item>
+    </style>
+</resources>

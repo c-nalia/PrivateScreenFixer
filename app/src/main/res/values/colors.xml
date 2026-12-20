@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="psf_bg">#0F1117</color>
+    <color name="psf_surface">#181C26</color>
+    <color name="psf_surface_elevated">#222836</color>
+    <color name="psf_primary">#6C9EFF</color>
+    <color name="psf_primary_dark">#3B6FD8</color>
+    <color name="psf_accent">#4CE0B3</color>
+    <color name="psf_warning">#FFB74D</color>
+    <color name="psf_danger">#FF6B6B</color>
+    <color name="psf_text_primary">#F3F5FA</color>
+    <color name="psf_text_secondary">#A4AEC4</color>
+    <color name="psf_divider">#2B3244</color>
+    <color name="ic_launcher_background">#141824</color>
+</resources>

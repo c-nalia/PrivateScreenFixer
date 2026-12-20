@@ -1,0 +1,13 @@
+plugins {
+    id 'com.android.application' version '8.5.2' apply false
+    id 'org.jetbrains.kotlin.android' version '1.9.24' apply false
+}
+
+// Avoid Microsoft OneDrive cloud-filter file locks on intermediate D8/Dex directories during incremental builds
+allprojects {
+    if (rootDir.absolutePath.toLowerCase().contains("onedrive")) {
+        layout.buildDirectory.set(
+            new File(System.getProperty("java.io.tmpdir"), "PrivateScreenFixer-build/${project.name}")
+        )
+    }
+}
