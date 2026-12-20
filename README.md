@@ -86,15 +86,6 @@ app/src/main/java/com/privatescreenfixer/app/
 
 ---
 
-## 🔒 Segurança para GitHub
-
-O arquivo `.gitignore` já está configurado para **nunca enviar ao Git**:
-- Builds e APKs compilados (`dist/`, `build/`, `app/build/`, `*.apk`, `*.aab`);
-- Chaves de assinatura e credenciais salvas (`keystore/`, `*.jks`, `*.keystore`, `keystore.properties`);
-- Ferramentas portáteis baixadas pelo compilador (`.tools/`, `local.properties`).
-
----
-
 ## 📄 Licença
 
 Distribuído sob a licença [MIT](LICENSE).
